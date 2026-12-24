@@ -1,6 +1,6 @@
 // Takar: penyimpan offline.
 // Setiap kali index.html atau ikon diganti, naikkan angka versi di bawah ini.
-const VERSI = 'takar-v1';
+const VERSI = 'takar-v2';
 const BERKAS = ['./', 'index.html', 'manifest.json', 'ikon-180.png', 'ikon-192.png', 'ikon-512.png', 'ikon-maskable-512.png'];
 
 self.addEventListener('install', (e) => {
